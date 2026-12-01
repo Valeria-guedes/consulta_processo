@@ -1,0 +1,33 @@
+======================================== 
+Inicio: 01/12/2026  9:13:56,75 
+[01/12/2026 09:14:00] Iniciando automação...
+Blocos detectados para atualização: ['08/2026 107/102', '09/2026 107', '09/2026 102']
+[01/12/2026 09:14:21] Concluído. Alertas >24h enviados: 0
+Fim (codigo 0): 01/12/2026  9:14:21,22 
+======================================== 
+Inicio: 01/12/2026  9:18:04,29 
+[01/12/2026 09:18:05] Iniciando automação...
+Blocos detectados para atualização: ['08/2026 107/102', '09/2026 107', '09/2026 102']
+[01/12/2026 09:18:26] Concluído. Alertas >24h enviados: 0
+Fim (codigo 0): 01/12/2026  9:18:26,25 
+======================================== 
+Inicio: 01/12/2026  9:19:06,74 
+[01/12/2026 09:19:07] Iniciando automação...
+Blocos detectados para atualização: ['08/2026 107/102', '09/2026 107', '09/2026 102']
+[01/12/2026 09:19:29] Concluído. Alertas >24h enviados: 0
+Fim (codigo 0): 01/12/2026  9:19:29,81 
+======================================== 
+Inicio: 01/12/2026  9:41:03,55 
+[01/12/2026 09:41:04] Iniciando automação...
+Blocos detectados para atualização: ['08/2026 107/102', '09/2026 107', '09/2026 102']
+[01/12/2026 09:41:39] Concluído. Alertas >24h enviados: 0
+Fim (codigo 0): 01/12/2026  9:41:40,08 
+======================================== 
+Inicio: 01/12/2026 12:00:03,46 
+[01/12/2026 12:05:07] Iniciando automação...
+[BACKUP] Salvo em: G:\Meu Drive\SIG\backups_planilha\backup_antes_execucao_20261201_120510_consulta_processo.xlsx
+[BACKUP] Salvo em: C:\Users\valeria.guedes\Desktop\auto-protocolo\backups_planilha\backup_antes_execucao_20261201_120510_consulta_processo.xlsx
+Blocos detectados (Pagamentos): ['02/2026', '03/2026', '04/2026', '05/2026', '06/2026', '07/2026', '08/2026 107/102', '09/2026 107', '09/2026 102']
+Aba 'Administrativos' detectada da linha 2 até 262 (colunas SIT=4, DATA=5, HORA=6).
+[01/12/2026 12:09:04] Concluído. Alertas >48h enviados: 0
+Fim (codigo 0): 01/12/2026 12:09:04,98 

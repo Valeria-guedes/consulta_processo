@@ -1,0 +1,21 @@
+[project]
+name = "auto-protocolo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Valeria-guedes", email = "valeriaguedescosta3@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "playwright>=1.65.2",
+    "streamlit>=1.67.0",
+]
+
+[project.scripts]
+auto-protocolo = "auto_protocolo:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

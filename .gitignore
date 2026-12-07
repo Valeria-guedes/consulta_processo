@@ -8,3 +8,20 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Credenciais e segredos
+service_account.json
+*.json.bak
+.env
+
+# Backups, bancos locais, logs e pastas de trabalho
+*.bak
+*_antes_*
+*_backup_*
+automacao_sig2.py
+*.sqlite3
+logs/
+backups_drive/
+backups_planilha/
+trabalho_drive/
+.agents/
